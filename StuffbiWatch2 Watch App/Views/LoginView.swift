@@ -10,8 +10,8 @@ import SwiftUI
 // MARK: - LOGIN VIEW
 
 struct LoginView: View {
-    @State private var email = "admin@gmail.com"
-    @State private var password = "admin123"
+    @State private var email = "test@gmail.com"
+    @State private var password = "test123"
     @State private var isLoading = false
     @State private var errorText: String?
 

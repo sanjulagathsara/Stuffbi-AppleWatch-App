@@ -1,0 +1,76 @@
+# =========================
+# Xcode / macOS
+# =========================
+.DS_Store
+*.swp
+*.lock
+
+# =========================
+# Build Artifacts
+# =========================
+build/
+DerivedData/
+*.xcarchive
+*.ipa
+
+# =========================
+# Xcode User Data
+# =========================
+xcuserdata/
+*.xcuserstate
+*.xcuserdatad
+
+# =========================
+# Swift Package Manager
+# =========================
+.build/
+Package.resolved
+
+# =========================
+# CocoaPods (if ever used)
+# =========================
+Pods/
+Podfile.lock
+
+# =========================
+# Carthage (if ever used)
+# =========================
+Carthage/Build/
+
+# =========================
+# Fastlane
+# =========================
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/
+fastlane/test_output/
+
+# =========================
+# Credentials / Secrets
+# =========================
+*.env
+.env
+.env.*
+Secrets.plist
+
+# =========================
+# Certificates & Profiles
+# =========================
+*.p12
+*.cer
+*.mobileprovision
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# TestFlight / Export
+# =========================
+ExportOptions.plist
+
+# =========================
+# Temporary / Backup Files
+# =========================
+*~
